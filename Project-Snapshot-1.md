@@ -20,7 +20,7 @@
 * I had finals to study for which is why I'm behind schedule.
 * Working on a website application for Software Engineering (need better time management)
 
-Weekly Stand Up Meetings:
+### Weekly Stand Up Meetings:
 * Week#1 (Feb 5): Professor gave an idea on how to split up the classes. Gave me a diagram of . Also discussed about payment structure.
 * Week#2 (Feb 12): Went over system design document.
 * Week#3 (Feb 19): Showed professor the simple android application I created on my mobile phone. 
