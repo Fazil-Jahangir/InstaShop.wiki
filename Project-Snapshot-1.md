@@ -26,5 +26,5 @@
 * Week#3 (Feb 19): Showed professor the simple android application I created on my mobile phone. 
 * Week#4: Absent because of sickness. 
  
-Gantt Chart:
+### Gantt Chart:
 ![](https://github.com/Fazil-Jahangir/InstaShop/blob/master/InstaShop%20Documents/Gantt%20Chart.PNG)
