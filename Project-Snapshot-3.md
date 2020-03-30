@@ -20,7 +20,7 @@
 * COVID-19
 * Spring Break
   * I went back to LA for spring break but my desktop with all the files, ide, and tools were in Stockton.
-  * College declared work from home and I recently went back to Stockton to retrieve my desktop and other belongings because parents wouldn't let me go earlier. I have grandparents at home and they were afraid that I might contract the virus so they made me stay at home.
+  * College declared work from home and I recently went back to Stockton to retrieve my desktop and other belongings because parents wouldn't let me go earlier. I have grandparents at home and they were afraid that I might contract the virus and spread it to them so they made me stay at home for couple of days.
 
 ### Weekly Stand Up Meetings:
 * Canceled
