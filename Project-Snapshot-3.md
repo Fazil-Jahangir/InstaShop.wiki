@@ -27,4 +27,4 @@
  
 ### Gantt Chart:
 * Need to  update:
-![](https://github.com/Fazil-Jahangir/InstaShop/blob/master/InstaShop%20Documents/Gantt%20Chart.PNG)
+![](https://raw.githubusercontent.com/Fazil-Jahangir/InstaShop/master/InstaShop%20Documents/Snapshot%20%233%20Gantt%20Chart.PNG)
